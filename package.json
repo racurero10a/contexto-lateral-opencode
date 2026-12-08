@@ -21,13 +21,16 @@
     "opencode-go"
   ],
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/racurero10a/opencode-contexto-lateral.git"
+    "url": "git+https://github.com/racurero10a/contexto-lateral-opencode.git"
   },
-  "homepage": "https://github.com/racurero10a/opencode-contexto-lateral#readme",
+  "homepage": "https://github.com/racurero10a/contexto-lateral-opencode#readme",
   "bugs": {
-    "url": "https://github.com/racurero10a/opencode-contexto-lateral/issues"
+    "url": "https://github.com/racurero10a/contexto-lateral-opencode/issues"
   },
   "peerDependencies": {
     "@opencode-ai/plugin": ">=1.18.29 <2",
