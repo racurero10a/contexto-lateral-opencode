@@ -1,0 +1,54 @@
+{
+  "name": "opencode-contexto-lateral",
+  "version": "0.1.0",
+  "description": "Panel lateral para OpenCode con contexto, modelos, tokens, proyecto, MCP y cuotas de OpenCode Go",
+  "type": "module",
+  "exports": {
+    "./tui": "./dist/tui.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-tui",
+    "context",
+    "tokens",
+    "opencode-go"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/racurero10a/opencode-contexto-lateral.git"
+  },
+  "homepage": "https://github.com/racurero10a/opencode-contexto-lateral#readme",
+  "bugs": {
+    "url": "https://github.com/racurero10a/opencode-contexto-lateral/issues"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.18.29 <2",
+    "@opentui/core": ">=0.4.0",
+    "@opentui/solid": ">=0.4.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "1.19.4",
+    "@opencode-ai/sdk": "1.19.4",
+    "@opentui/core": "0.4.5",
+    "@opentui/keymap": "0.4.5",
+    "@opentui/solid": "0.4.5",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "solid-js": "1.9.12",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "build": "esbuild tui.tsx --jsx=automatic --jsx-import-source=@opentui/solid --format=esm --target=es2023 --outfile=dist/tui.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  }
+}
